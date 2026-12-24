@@ -1,0 +1,92 @@
+[
+  {
+    "ticket": 1,
+    "queue": "Access",
+    "minutes": 4
+  },
+  {
+    "ticket": 2,
+    "queue": "Access",
+    "minutes": 5
+  },
+  {
+    "ticket": 3,
+    "queue": "Access",
+    "minutes": 6
+  },
+  {
+    "ticket": 4,
+    "queue": "Access",
+    "minutes": 8
+  },
+  {
+    "ticket": 5,
+    "queue": "Access",
+    "minutes": 10
+  },
+  {
+    "ticket": 6,
+    "queue": "Access",
+    "minutes": 87
+  },
+  {
+    "ticket": 7,
+    "queue": "Billing",
+    "minutes": 9
+  },
+  {
+    "ticket": 8,
+    "queue": "Billing",
+    "minutes": 10
+  },
+  {
+    "ticket": 9,
+    "queue": "Billing",
+    "minutes": 11
+  },
+  {
+    "ticket": 10,
+    "queue": "Billing",
+    "minutes": 12
+  },
+  {
+    "ticket": 11,
+    "queue": "Billing",
+    "minutes": 13
+  },
+  {
+    "ticket": 12,
+    "queue": "Billing",
+    "minutes": 14
+  },
+  {
+    "ticket": 13,
+    "queue": "Setup",
+    "minutes": 3
+  },
+  {
+    "ticket": 14,
+    "queue": "Setup",
+    "minutes": 4
+  },
+  {
+    "ticket": 15,
+    "queue": "Setup",
+    "minutes": 5
+  },
+  {
+    "ticket": 16,
+    "queue": "Setup",
+    "minutes": 9
+  },
+  {
+    "ticket": 17,
+    "queue": "Setup",
+    "minutes": 16
+  },
+  {
+    "ticket": 18,
+    "queue": "Setup",
+    "minutes": null
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "session": "Python",
+    "seats": 25,
+    "requests": 42,
+    "cost": 4
+  },
+  {
+    "session": "Web",
+    "seats": 20,
+    "requests": 30,
+    "cost": 3
+  },
+  {
+    "session": "Data",
+    "seats": 18,
+    "requests": 29,
+    "cost": 3
+  },
+  {
+    "session": "Design",
+    "seats": 15,
+    "requests": 19,
+    "cost": 2
+  },
+  {
+    "session": "Cloud",
+    "seats": 14,
+    "requests": 21,
+    "cost": 2
+  }
+]

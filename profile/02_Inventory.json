@@ -1,0 +1,52 @@
+[
+  {
+    "id": "T1",
+    "item": "Cable",
+    "delta": 12
+  },
+  {
+    "id": "T2",
+    "item": "Adapter",
+    "delta": 8
+  },
+  {
+    "id": "T3",
+    "item": "Cable",
+    "delta": -9
+  },
+  {
+    "id": "T3",
+    "item": "Cable",
+    "delta": -9
+  },
+  {
+    "id": "T4",
+    "item": "Adapter",
+    "delta": -4
+  },
+  {
+    "id": "T5",
+    "item": "Cable",
+    "delta": null
+  },
+  {
+    "id": "T6",
+    "item": "Stand",
+    "delta": 6
+  },
+  {
+    "id": "T7",
+    "item": "Stand",
+    "delta": -2
+  },
+  {
+    "id": "T8",
+    "item": "Adapter",
+    "delta": 1
+  },
+  {
+    "id": "T9",
+    "item": "Stand",
+    "delta": -1
+  }
+]
