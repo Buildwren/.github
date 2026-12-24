@@ -1,0 +1,5 @@
+route,shift,scheduled,missed
+A,Morning,800,12
+A,Afternoon,200,8
+B,Morning,40,5
+B,Afternoon,60,3
